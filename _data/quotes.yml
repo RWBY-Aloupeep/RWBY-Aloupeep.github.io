@@ -11,7 +11,7 @@
 # The window holds two lines (some 100 characters); a longer quote is set a
 # size or two smaller to fit, so keep them short.
 
-- quote: "Measure your success in life by how many of the people you want to have love you actually love you."
+- quote: "Measure your success in life by how many of the people you want to have love you actually do love you."
   author: Warren Buffett
   default: true
 - quote: "Make room for being bored, and you create the mental space to wrestle with life’s deeper questions of meaning and purpose."
