@@ -8,11 +8,15 @@
       file: "Vector-Calculus-And-Complex-Variables.pdf"
     - title: "Dynamical Systems and Chaos"
       file: "Dynamical-Systems-And-Chaos.pdf"
+    - title: "Probability and Random Processes"
+      file: "Probability-And-Random-Processes.pdf"
 
 - topic: "Computation & Optimization"
   notes:
     - title: "Numerical Analysis"
       file: "Numerical-Analysis.pdf"
+    - title: "Numerical Linear Algebra"
+      file: "Numerical-Linear-Algebra.pdf"
     - title: "Scientific Computing"
       file: "Scientific-Computing.pdf"
     - title: "Data-Driven Optimization"
